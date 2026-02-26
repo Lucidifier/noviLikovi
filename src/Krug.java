@@ -23,8 +23,6 @@ public class Krug extends GeometrijskiLik {
         return this.povrsina;
     }
 
-
-
     @Override
     public double opseg() {
         return 2 * Math.PI * radius;
